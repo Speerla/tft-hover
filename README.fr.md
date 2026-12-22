@@ -20,9 +20,35 @@ TFT Hover est une extension Twitch gratuite pour les streamers Teamfight Tactics
 | **Ta boutique.** Les cinq cartes que tu regardes, avec leur sort et leurs stats. | **Tes objets.** Composants et objets finis qui attendent à gauche du plateau. |
 
 - Un clic épingle la fiche avec tous les détails. Un petit bouton **TFT** affiche toutes les zones d'un coup.
-- Fiches en français ou en anglais, selon la langue Twitch de chaque viewer.
+- Les libellés suivent la langue Twitch de chaque viewer, français ou anglais. Les textes des sorts, des traits et des objets sont en anglais pour l'instant.
 - Chaque fiche attend le délai du stream de ce viewer : elle colle à l'image qu'il voit, pas à ton écran en direct.
 - Pour les viewers sur ordinateur. L'appli mobile de Twitch n'affiche pas les extensions en overlay.
+
+## Les petits détails
+
+**Dans les fiches**
+
+- **Les chiffres sont ceux de l'unité.** Là où un sort affiche 190/285/440, une unité 2 étoiles montre 285. On lit la valeur qui compte, pas trois au choix.
+- **Les objets sont déjà comptés.** PV, AD, AP, vitesse d'attaque, armure et RM sont calculés avec les étoiles et les objets de l'unité. Ce que les objets ajoutent est en vert.
+- **Court au survol, complet au clic.** Le survol donne une fiche compacte. Le clic l'épingle et ouvre le reste : textes des objets, paliers des traits, ce qui manque pour le suivant. Échap la ferme.
+- **Les traits connaissent ton plateau.** Le palier atteint est mis en avant, et dans la liste des champions, ceux que tu joues ressortent.
+- **Le banc aussi.** Chacune des neuf cases du banc a sa zone, avec les étoiles et les objets de l'unité.
+
+**Sur le stream**
+
+- **Invisible tant qu'on n'en a pas besoin.** Aucun cadre dessiné sur ta partie. Les zones ne se voient que si le viewer les allume avec le bouton TFT, et son choix est retenu.
+- **Les fiches suivent le combat.** Quand une unité marche, sa zone avance avec elle, et la fiche ouverte glisse au lieu de se fermer et de se rouvrir.
+- **De petits signaux.** Un trait dont le compte change ou une unité qui vient d'être reconnue a un bref éclat doré.
+- **Elle laisse la place.** Les zones évitent les commandes du lecteur Twitch, et tout s'efface pendant les chargements.
+- **Moins d'animations pour ceux qui le demandent.** Elle respecte le réglage « réduire les animations » de l'ordinateur du viewer.
+
+**Sur ton PC**
+
+- **Le jeu passe d'abord.** L'appli tourne avec une priorité Windows plus basse que TFT et que l'encodeur de ton stream.
+- **Éteinte, c'est éteinte.** Après `!hover off`, l'appli arrête de lire ton écran jusqu'à ce que tu la rallumes.
+- **Pas de fiches décalées.** Si TFT n'est pas en 16:9, elle le dit et n'affiche rien, plutôt que des fiches au mauvais endroit.
+- **Elle fait le ménage.** Si l'appli s'arrête, les zones disparaissent chez les viewers en une trentaine de secondes.
+- **Elle suit les patchs.** Mes outils vérifient toutes les six heures s'il y a un nouveau patch TFT et refont les fiches. Tu les reçois ensuite avec la version suivante de l'extension et de l'appli.
 
 ## Ce qu'elle ne fait jamais
 
@@ -67,7 +93,7 @@ L'extension est en test chez Twitch : seuls les comptes de sa liste de test la v
 
 ## Qui l'a faite
 
-Robin, développeur indépendant qui joue beaucoup à TFT. Gratuit, sans pub, sans compte.
+Robin, développeur indépendant qui joue beaucoup à TFT. Je la fais sous mon nom de studio, [Speerla](https://speerlastudio.com). Gratuit, sans pub, sans compte.
 
 [Confidentialité](https://tft-hover-relay.vercel.app/privacy.html) · [Conditions](https://tft-hover-relay.vercel.app/terms.html)
 

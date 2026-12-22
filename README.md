@@ -20,9 +20,35 @@ TFT Hover is a free Twitch extension for Teamfight Tactics streamers. Someone jo
 | **Your shop.** The five cards you are looking at, with their ability and stats. | **Your items.** Components and finished items waiting on the left of your board. |
 
 - Click a card to pin it with the full details. A small **TFT** button shows every zone at once.
-- Cards come in English or French, following each viewer's Twitch language.
+- Labels follow each viewer's Twitch language, English or French. Ability, trait and item texts are in English for now.
 - Each card waits for that viewer's stream delay, so it matches the picture they see, not your live screen.
 - Works for viewers on a computer. Twitch does not show overlay extensions in its mobile app.
+
+## The little things
+
+**In the cards**
+
+- **The numbers are for that unit.** Where an ability reads 190/285/440, a 2-star unit shows 285. You read the value that applies, not three to choose from.
+- **Items are already counted.** HP, AD, AP, attack speed, armor and MR are worked out with the star level and the items on the unit. What the items add shows in green.
+- **Short on hover, full on click.** Hovering gives a compact card. Clicking pins it and opens the rest: item texts, trait tiers, what is missing for the next tier. Escape closes it.
+- **Traits know your board.** The tier you reached is highlighted, and in the list of champions the ones you are playing stand out.
+- **The bench too.** Each of the nine bench slots has its own zone, with the unit's stars and items.
+
+**On the stream**
+
+- **Invisible until you need it.** No boxes drawn over your game. The zones only show if the viewer turns them on with the TFT button, and the choice is remembered.
+- **Cards follow the fight.** When a unit walks, its zone moves with it, and the open card slides along instead of closing and opening again.
+- **Small signals.** A trait that changes count or a unit that has just been recognized gets a short golden flash.
+- **It makes room.** Zones stay clear of the Twitch player controls, and everything goes away on loading screens.
+- **Fewer animations if you asked for it.** It respects the "reduce motion" setting of the viewer's computer.
+
+**On your PC**
+
+- **The game comes first.** The app runs at a lower Windows priority than TFT and your stream encoder.
+- **Off means off.** After `!hover off`, the app stops reading your screen until you turn it back on.
+- **No wrong screen format.** If TFT is not in 16:9, it says so and shows nothing, rather than cards in the wrong place.
+- **It cleans up after itself.** If the app stops, the zones disappear for viewers within about thirty seconds.
+- **It keeps up with patches.** My tools check for a new TFT patch every six hours and rebuild the cards. You then get them with the next version of the extension and the app.
 
 ## What it never does
 
@@ -67,7 +93,7 @@ The extension is in testing on Twitch: only accounts on its test list can see it
 
 ## Who made it
 
-Robin, a solo developer who plays a lot of TFT. Free, no ads, no account.
+Robin, a solo developer who plays a lot of TFT. I build it under my studio name, [Speerla](https://speerlastudio.com). Free, no ads, no account.
 
 [Privacy](https://tft-hover-relay.vercel.app/privacy.html) · [Terms](https://tft-hover-relay.vercel.app/terms.html)
 
