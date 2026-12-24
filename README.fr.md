@@ -4,7 +4,7 @@
 
 TFT Hover est une extension Twitch gratuite. On passe la souris sur le stream et la fiche de ce qu'on survole s'ouvre : une unité et ses objets, un trait, un augment, la boutique, les objets qui attendent à côté du plateau, le banc. C'est surtout pratique quand on découvre le set, ou qu'on arrive au milieu d'une partie.
 
-![TFT Hover sur une vraie partie](media/demo.gif)
+![TFT Hover sur une vraie partie](media/apercu.gif)
 
 <sub>Une vraie partie (étape 5-1, 1re place), rejouée dans l'extension à une image de jeu par seconde. Les noms des joueurs sont masqués.</sub>
 

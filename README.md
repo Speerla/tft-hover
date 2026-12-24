@@ -4,7 +4,7 @@
 
 TFT Hover is a free Twitch extension. Move the mouse over the stream and the card of whatever is under it opens: a unit and its items, a trait, an augment, the shop, the items waiting next to the board, the bench. It helps most when the set is new, or when you join in the middle of a game.
 
-![TFT Hover on a real game](media/demo.gif)
+![TFT Hover on a real game](media/apercu.gif)
 
 <sub>A real game (stage 5-1, 1st place), replayed through the extension at one game image per second. Player names are hidden.</sub>
 
