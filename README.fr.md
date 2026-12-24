@@ -6,7 +6,7 @@ TFT Hover est une extension Twitch gratuite. On passe la souris sur le stream et
 
 ![TFT Hover sur une vraie partie](media/demo.gif)
 
-<sub>Une vraie partie (étape 5-5, 1re place), rejouée dans l'extension. Les noms des joueurs sont floutés.</sub>
+<sub>Une vraie partie (étape 5-1, 1re place), rejouée dans l'extension à une image de jeu par seconde. Les noms des joueurs sont masqués.</sub>
 
 **[L'essayer à la souris](https://speerlastudio.com/tft-hover)** : l'extension elle-même, sur une manche d'une vraie partie. Rien à installer.
 

@@ -6,7 +6,7 @@ TFT Hover is a free Twitch extension. Move the mouse over the stream and the car
 
 ![TFT Hover on a real game](media/demo.gif)
 
-<sub>A real game (stage 5-5, 1st place), replayed through the extension. Player names are blurred.</sub>
+<sub>A real game (stage 5-1, 1st place), replayed through the extension at one game image per second. Player names are hidden.</sub>
 
 **[Try it with your mouse](https://speerlastudio.com/en/tft-hover)**: the extension itself, running on one round of a real game. Nothing to install.
 
