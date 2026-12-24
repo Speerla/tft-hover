@@ -1,95 +1,108 @@
 # TFT Hover
 
-**Tes viewers survolent ton stream et lisent ton plateau.**
+**Un stream Teamfight Tactics qui se lit à la souris.**
 
-TFT Hover est une extension Twitch gratuite pour les streamers Teamfight Tactics. Quelqu'un arrive en plein combat, passe la souris sur le stream, et lit la fiche de ce qu'il survole : tes unités et leurs objets, tes traits, ta boutique, les objets qui attendent à côté de ton plateau.
+TFT Hover est une extension Twitch gratuite. On passe la souris sur le stream et la fiche de ce qu'on survole s'ouvre : une unité et ses objets, un trait, un augment, la boutique, les objets qui attendent à côté du plateau, le banc. C'est surtout pratique quand on découvre le set, ou qu'on arrive au milieu d'une partie.
 
 ![TFT Hover sur une vraie partie](media/demo.gif)
 
 <sub>Une vraie partie (étape 5-5, 1re place), rejouée dans l'extension. Les noms des joueurs sont floutés.</sub>
 
+**[L'essayer à la souris](https://speerlastudio.com/tft-hover)** : l'extension elle-même, sur une manche d'une vraie partie. Rien à installer.
+
 [English version](README.md)
 
-## Ce que voit le viewer
+## Ce qu'on peut survoler
 
 | | |
 |---|---|
-| ![Fiche d'unité](media/unit.jpg) | ![Fiche de trait](media/trait.jpg) |
-| **Tes unités, en combat aussi.** Nom, étoiles, coût, traits, le sort à son niveau d'étoile, les stats avec ses objets. | **Tes traits.** Ce que fait le trait, chaque palier, et lesquelles de tes unités comptent. |
-| ![Fiche de boutique](media/shop.jpg) | ![Fiche d'objet](media/item.jpg) |
-| **Ta boutique.** Les cinq cartes que tu regardes, avec leur sort et leurs stats. | **Tes objets.** Composants et objets finis qui attendent à gauche du plateau. |
+| <img src="media/fiche-fr.webp" alt="Fiche complète d'une unité" width="260"> | ![Fiche d'unité en combat](media/combat-fr.webp) |
+| **Les unités, fiche complète.** Un clic ouvre les stats, les traits actifs, chaque objet et le sort. | **Les unités, en combat aussi.** Nom, étoiles, traits et sort. La fiche suit l'unité quand elle bouge. |
+| ![Fiche de trait](media/trait-fr.webp) | ![Fiche d'augment](media/augment-fr.webp) |
+| **Les traits.** Ce que fait le trait et tous ses paliers. En couleur, les champions déjà sur le plateau. | **Les augments.** Ceux déjà choisis, avec leur texte. Pas de winrate. |
+| ![Fiche d'objet](media/objet-fr.webp) | ![Fiche de boutique](media/boutique-fr.webp) |
+| **Les objets.** Ceux qui attendent à gauche. Un composant liste les dix objets qu'il permet de faire. | **La boutique.** Les cinq cartes proposées, avec leur sort et leurs stats. |
+| ![Fiche du banc](media/banc-fr.webp) | ![Le dernier plateau pendant le carrousel](media/carrousel-fr.webp) |
+| **Le banc.** Les neuf cases, avec les étoiles et les objets. | **Le carrousel.** Le dernier plateau du streamer reste consultable. |
 
-- Un clic épingle la fiche avec tous les détails. Un petit bouton **TFT** affiche toutes les zones d'un coup.
-- Les libellés suivent la langue Twitch de chaque viewer, français ou anglais. Les textes des sorts, des traits et des objets sont en anglais pour l'instant.
-- Chaque fiche attend le délai du stream de ce viewer : elle colle à l'image qu'il voit, pas à ton écran en direct.
-- Pour les viewers sur ordinateur. L'appli mobile de Twitch n'affiche pas les extensions en overlay.
+- Un clic épingle la fiche avec tous les détails, Échap la ferme. Un petit bouton **TFT** affiche toutes les zones d'un coup.
+- Les libellés suivent la langue Twitch de chaque viewer, français ou anglais. Les textes des sorts, des traits, des augments et des objets sont en anglais pour l'instant.
+- Chaque fiche attend le délai du stream de ce viewer : elle colle à l'image qu'il a sous les yeux.
+- Pour les viewers sur ordinateur. L'appli mobile de Twitch n'affiche pas les extensions en overlay, et elles n'apparaissent pas sur les rediffusions.
 
 ## Les petits détails
 
 **Dans les fiches**
 
-- **Les chiffres sont ceux de l'unité.** Là où un sort affiche 190/285/440, une unité 2 étoiles montre 285. On lit la valeur qui compte, pas trois au choix.
+- **Les chiffres sont ceux de l'unité.** Là où un sort affiche 190/285/440, une unité 2 étoiles montre 285.
 - **Les objets sont déjà comptés.** PV, AD, AP, vitesse d'attaque, armure et RM sont calculés avec les étoiles et les objets de l'unité. Ce que les objets ajoutent est en vert.
-- **Court au survol, complet au clic.** Le survol donne une fiche compacte. Le clic l'épingle et ouvre le reste : textes des objets, paliers des traits, ce qui manque pour le suivant. Échap la ferme.
-- **Les traits connaissent ton plateau.** Le palier atteint est mis en avant, et dans la liste des champions, ceux que tu joues ressortent.
-- **Le banc aussi.** Chacune des neuf cases du banc a sa zone, avec les étoiles et les objets de l'unité.
+- **Les traits connaissent le plateau.** Le palier atteint est mis en avant, les champions joués aussi.
 
 **Sur le stream**
 
-- **Invisible tant qu'on n'en a pas besoin.** Aucun cadre dessiné sur ta partie. Les zones ne se voient que si le viewer les allume avec le bouton TFT, et son choix est retenu.
-- **Les fiches suivent le combat.** Quand une unité marche, sa zone avance avec elle, et la fiche ouverte glisse au lieu de se fermer et de se rouvrir.
-- **De petits signaux.** Un trait dont le compte change ou une unité qui vient d'être reconnue a un bref éclat doré.
+- **Invisible tant qu'on n'en a pas besoin.** Rien n'est dessiné sur la partie. Les zones ne se voient que chez le viewer qui les allume avec le bouton TFT, et son choix est retenu.
+- **Des zones à la forme du jeu.** La surbrillance épouse l'hexagone, la case du banc ou la carte de la boutique.
 - **Elle laisse la place.** Les zones évitent les commandes du lecteur Twitch, et tout s'efface pendant les chargements.
-- **Moins d'animations pour ceux qui le demandent.** Elle respecte le réglage « réduire les animations » de l'ordinateur du viewer.
+- **Moins d'animations sur demande.** Elle respecte le réglage « réduire les animations » de l'ordinateur du viewer.
 
-**Sur ton PC**
+**Sur le PC du streamer**
 
-- **Le jeu passe d'abord.** L'appli tourne avec une priorité Windows plus basse que TFT et que l'encodeur de ton stream.
-- **Éteinte, c'est éteinte.** Après `!hover off`, l'appli arrête de lire ton écran jusqu'à ce que tu la rallumes.
-- **Pas de fiches décalées.** Si TFT n'est pas en 16:9, elle le dit et n'affiche rien, plutôt que des fiches au mauvais endroit.
-- **Elle fait le ménage.** Si l'appli s'arrête, les zones disparaissent chez les viewers en une trentaine de secondes.
-- **Elle suit les patchs.** Mes outils vérifient toutes les six heures s'il y a un nouveau patch TFT et refont les fiches. Tu les reçois ensuite avec la version suivante de l'extension et de l'appli.
+- **Le jeu passe d'abord.** L'appli tourne avec une priorité Windows plus basse que TFT et que l'encodeur du stream.
+- **Éteinte, c'est éteinte.** Après `!hover off`, l'appli arrête de lire l'écran jusqu'à ce qu'on la rallume.
+- **Pas de fiches décalées.** Si TFT n'est pas en 16:9, elle le dit et n'affiche rien.
+- **Elle fait le ménage.** Si l'appli s'arrête, les zones disparaissent en une trentaine de secondes.
+- **Elle suit les patchs.** Mes outils vérifient toutes les six heures s'il y a un nouveau patch TFT et refont les fiches. Elles arrivent avec la version suivante de l'extension et de l'appli.
 
 ## Ce qu'elle ne fait jamais
 
-- **Pas de scout.** Les plateaux adverses ne sont jamais affichés.
-- **Pas de winrate, pas de tier list, pas de conseil.** Rien qui ne soit pas déjà sur ton stream.
-- **Pas de compte à lier, pas de bot.** L'appli lit ton chat en anonyme pour repérer `!hover on` et `!hover off`, et n'y écrit jamais.
-- **Pas de base de données.** Le relais transmet l'état du moment à tes viewers et ne garde rien.
+- **Pas de scout.** Les plateaux adverses n'ont jamais de fiche, même quand le streamer va les regarder.
+- **Pas de winrate, pas de tier list, pas de conseil.** Rien qui ne soit pas déjà sur le stream.
+- **Pas de compte à lier, pas de bot.** L'appli lit le chat en anonyme pour repérer `!hover on` et `!hover off`, et n'y écrit jamais.
+- **Pas de base de données.** Le relais transmet l'état du moment et ne garde rien.
 
-Le viewer voit ce qui est déjà sur ton écran, sous une forme qu'il peut lire. C'est la limite que Riot fixe aux outils TFT, et TFT Hover reste dedans.
+Le viewer voit ce qui est déjà sur l'écran du streamer, sous une forme qu'il peut lire. C'est la limite que Riot fixe aux outils TFT, et TFT Hover reste dedans.
 
-## Ce que tu fais, côté streamer
+## L'installer sur une chaîne
 
-1. Installe TFT Hover depuis la page des extensions Twitch et mets-la en overlay.
-2. Ouvre sa page de configuration : elle affiche ta clé.
-3. Lance `TFTHover.exe` sur ton PC et colle la clé, une seule fois.
-4. Joue.
+1. Installer TFT Hover sur la chaîne et la mettre en overlay.
+2. Ouvrir sa page de configuration : elle affiche une clé.
+3. Lancer `TFTHover.exe` sur le PC du stream et coller la clé, une seule fois. L'appli n'est pas signée, donc Windows peut afficher un avertissement la première fois : « Informations complémentaires », puis « Exécuter quand même ».
+4. Jouer.
 
-`!hover off` dans ton chat la cache pour tout le monde, `!hover on` la remet. Tes modos peuvent le faire aussi.
+`!hover off` dans le chat la cache pour tout le monde, `!hover on` la remet. Les modos peuvent le faire aussi.
 
-Si le jeu ne prend pas tout ton stream (caméra, mise en page perso), tu indiques à la page de configuration où il se trouve, en pourcentage, comme quand tu places une source dans OBS.
+Si le jeu ne prend pas tout le stream (caméra, mise en page perso), la page de configuration demande sa position en pourcentage, comme pour placer une source dans OBS.
 
 Il faut Windows et TFT en 16:9.
 
 ## Comment ça marche
 
 ```
-Ton PC                           Relais                     Twitch
-TFTHover.exe   -- état -->       vérifie ta clé     -->    l'extension sur ton stream
+PC du streamer                   Relais                     Twitch
+TFTHover.exe   -- état -->       vérifie la clé     -->    l'extension sur le stream
 lit l'image du jeu               un petit message           fiches retardées pour coller
 et les fichiers du jeu           par seconde, rien gardé    au stream de chaque viewer
 ```
 
-L'appli ne lit que ta propre ligne dans les fichiers que le jeu écrit sur ton PC. Rien sur les autres joueurs.
+Les unités sont nommées d'après l'image, par un petit réseau de neurones entraîné sur des parties du set 19, puis vérifiées avec le relevé de manche que le jeu écrit sur le PC. L'appli n'y lit que la ligne du streamer, rien sur les autres joueurs.
 
 ## Où on en est
 
-C'est une bêta, et je la teste sur mes propres parties. Les noms des unités viennent de l'image et du relevé de manche que le jeu écrit sur ton PC. Elle est faite pour laisser une unité sans fiche plutôt que deviner : dans un gros combat de fin de partie, quelques unités peuvent rester sans fiche.
+C'est une bêta, et ses erreurs sont comptées. Le 24 décembre 2026, j'ai rejoué six de mes parties que la reconnaissance n'avait jamais vues, puis comparé le résultat au vrai plateau :
 
-L'extension est en test chez Twitch : seuls les comptes de sa liste de test la voient. Avant de l'envoyer en revue chez Twitch, je cherche quelques streamers TFT pour l'essayer sur leur propre stream et me dire ce qui cloche.
+| | |
+|---|---|
+| **98,8 %** | des 15 941 unités avaient le bon nom |
+| **13** | avaient un mauvais nom. Les autres sont restées sans fiche : dans le doute, elle ne dit rien |
+| **99,2 %** | avaient exactement les bons objets en combat, 98,1 % entre les combats |
 
-**Tu la veux sur ta chaîne ?** Écris à **speerlarob** sur Twitch, ou [ouvre une issue](../../issues/new). Je t'ajoute à la liste de test avec tes modos et je t'envoie l'appli.
+Dans un gros combat de fin de partie, quelques unités peuvent donc rester sans fiche.
+
+L'extension est en test chez Twitch : pour l'instant, seuls les comptes de sa liste de test la voient. Avant de l'envoyer en revue chez Twitch, je cherche quelques streamers TFT pour l'essayer sur leur chaîne et me dire ce qui cloche.
+
+**Pour l'avoir sur une chaîne :** un message à **[speerlarob](https://www.twitch.tv/speerlarob)** sur Twitch, ou [une issue ici](../../issues/new). J'ajoute la chaîne et ses modos à la liste de test et j'envoie l'appli.
+
+Ce dépôt est la vitrine du projet : le code n'est pas publié ici.
 
 ## Qui l'a faite
 
