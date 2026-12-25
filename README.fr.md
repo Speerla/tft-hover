@@ -4,9 +4,9 @@
 
 TFT Hover est une extension Twitch gratuite. On passe la souris sur le stream et la fiche de ce qu'on survole s'ouvre : une unité et ses objets, un trait, un augment, la boutique, les objets qui attendent à côté du plateau, le banc. C'est surtout pratique quand on découvre le set, ou qu'on arrive au milieu d'une partie.
 
-![TFT Hover sur une vraie partie](media/apercu.gif)
+![TFT Hover sur une vraie partie](media/exemple-5-1.gif)
 
-<sub>Une vraie partie (étape 5-1, 1re place), rejouée dans l'extension à une image de jeu par seconde. Les noms des joueurs sont masqués.</sub>
+<sub>Une vraie partie (étape 5-1, 1re place), montrée sur deux images fixes : la souris et les fiches, c'est l'extension elle-même. Les noms des joueurs sont masqués.</sub>
 
 **[L'essayer à la souris](https://speerlastudio.com/tft-hover)** : l'extension elle-même, sur une manche d'une vraie partie. Rien à installer.
 
@@ -66,7 +66,7 @@ Le viewer voit ce qui est déjà sur l'écran du streamer, sous une forme qu'il 
 
 1. Installer TFT Hover sur la chaîne et la mettre en overlay.
 2. Ouvrir sa page de configuration : elle affiche une clé.
-3. Lancer `TFTHover.exe` sur le PC du stream et coller la clé, une seule fois. L'appli n'est pas signée, donc Windows peut afficher un avertissement la première fois : « Informations complémentaires », puis « Exécuter quand même ».
+3. Installer l'appli TFT Hover sur le PC du stream et coller la clé, une seule fois. L'appli n'est pas signée, donc Windows peut afficher un avertissement la première fois : « Informations complémentaires », puis « Exécuter quand même ».
 4. Jouer.
 
 `!hover off` dans le chat la cache pour tout le monde, `!hover on` la remet. Les modos peuvent le faire aussi.

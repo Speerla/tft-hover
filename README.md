@@ -4,9 +4,9 @@
 
 TFT Hover is a free Twitch extension. Move the mouse over the stream and the card of whatever is under it opens: a unit and its items, a trait, an augment, the shop, the items waiting next to the board, the bench. It helps most when the set is new, or when you join in the middle of a game.
 
-![TFT Hover on a real game](media/apercu.gif)
+![TFT Hover on a real game](media/exemple-5-1.gif)
 
-<sub>A real game (stage 5-1, 1st place), replayed through the extension at one game image per second. Player names are hidden.</sub>
+<sub>A real game (stage 5-1, 1st place), shown on two still images: the mouse and the cards are the extension itself. Player names are hidden.</sub>
 
 **[Try it with your mouse](https://speerlastudio.com/en/tft-hover)**: the extension itself, running on one round of a real game. Nothing to install.
 
@@ -66,7 +66,7 @@ Viewers see what is already on the streamer's screen, in a form they can read. T
 
 1. Install TFT Hover on the channel and set it as an overlay.
 2. Open its configuration page. It shows a key.
-3. Run `TFTHover.exe` on the streaming PC and paste the key, once. The app is not signed, so Windows may show a warning the first time: "More info", then "Run anyway".
+3. Install the TFT Hover app on the streaming PC and paste the key, once. The app is not signed, so Windows may show a warning the first time: "More info", then "Run anyway".
 4. Play.
 
 `!hover off` in chat hides it for everyone, `!hover on` brings it back. Mods can do it too.
